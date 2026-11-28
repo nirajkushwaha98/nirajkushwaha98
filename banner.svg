@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="Niraj Kushwaha, Full Stack AI Developer">
+  <defs>
+    <pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#1b232d" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="220" fill="#0b0f14"/>
+  <rect width="900" height="220" fill="url(#g)"/>
+  <!-- right side line art -->
+  <g fill="none" stroke="#2a3644" stroke-width="1">
+    <circle cx="760" cy="110" r="90"/>
+    <circle cx="760" cy="110" r="60"/>
+    <circle cx="760" cy="110" r="30"/>
+    <path d="M640 110H880M760 -10V230"/>
+  </g>
+  <path d="M760 110 L822 52" stroke="#e8b04a" stroke-width="1.5"/>
+  <circle cx="822" cy="52" r="4" fill="#e8b04a"/>
+  <g stroke="#2a3644" stroke-width="1">
+    <path d="M640 104v12M700 106v8M820 106v8M880 104v12"/>
+  </g>
+  <!-- text -->
+  <g font-family="SF Mono, Menlo, Consolas, 'Liberation Mono', monospace">
+    <text x="48" y="62" fill="#e8b04a" font-size="13" letter-spacing="2">FULL STACK AI DEVELOPER</text>
+    <text x="48" y="118" fill="#e6edf3" font-size="46" font-weight="700" font-family="Helvetica Neue, Arial, sans-serif" letter-spacing="-1">Niraj Kushwaha</text>
+    <text x="48" y="152" fill="#8b98a5" font-size="14">Android, Unity and AI apps. MCA (AI &amp; ML), Chandigarh University.</text>
+    <text x="48" y="190" fill="#566271" font-size="12">kotlin / python / c# / js</text>
+  </g>
+</svg>
