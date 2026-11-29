@@ -2,7 +2,7 @@
 
 I build and ship products: a Hindi AI voiceover studio, on-device AI autocomplete for Mac, a file converter, Android apps and games. Founder of VoiceMods. Finishing my MCA in AI and ML.
 
-[Portfolio](https://niraj-kushwaha.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/niraj-kushwaha-0223b13a6)
+[Portfolio](https://nirajkushwaha.com/) · [LinkedIn](https://www.linkedin.com/in/niraj-kushwaha-0223b13a6)
 
 ## Products
 
@@ -62,4 +62,4 @@ I build and ship products: a Hindi AI voiceover studio, on-device AI autocomplet
 
 ## Contact
 
-[Portfolio](https://niraj-kushwaha.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/niraj-kushwaha-0223b13a6)
+[Portfolio](https://nirajkushwaha.com/) · [LinkedIn](https://www.linkedin.com/in/niraj-kushwaha-0223b13a6)
